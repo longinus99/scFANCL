@@ -1,5 +1,6 @@
 # scFANCL: Dual Contrastive Learning with False-negative correction at Cell level for single-cell RNA-seq Clustering
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Table of Contents
 
@@ -120,3 +121,8 @@ If oyu find **scFANCL** useful in your research, please cite the following work:
 }
 ```
 
+
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
