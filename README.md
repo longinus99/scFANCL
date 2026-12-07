@@ -39,19 +39,35 @@ Clustering performance across datasets, evaluated over 10 consecutive runs using
 
 ## 🗃️ Data
 
-The detailed statistics of the datasets are summarized below.
+The datasets used in this study are listed below. Click a dataset name to access its source page.
 
-| Dataset | Cells | Genes | Cell types | Sample |
-| --- | ---: | ---: | ---: | --- |
-| 10X PBMC | 4,271 | 16,449 | 8 | Human PBMC |
-| Klein | 2,717 | 24,175 | 4 | Mouse Embryo Stem Cells |
-| Camp1 | 777 | 19,020 | 7 | Human Liver |
-| Adam | 3,660 | 23,797 | 8 | Human Kidney |
-| Melanoma | 7,186 | 23,686 | 10 | Human Melanoma |
-| Chen | 14,437 | 23,284 | 47 | Mouse Brain |
-| HNSCC | 54,239 | 20,000 | 10 | Human HNSCC |
-
-Download the datasets from the [dataset directory](https://drive.google.com/drive/folders/1M0VaFZtQBDUqqXLGe8OUHzG1iIFNSTZE?usp=sharing). The metadata for each dataset can be obtained from its corresponding GEO entry.
+<table>
+  <tr>
+    <td><a href="https://www.10xgenomics.com/resources/datasets/3-k-pb-m-cs-from-a-healthy-donor-1-standard-1-1-0">10X PBMC</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67835">Darmanis</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81252">Camp1</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-5061">Segerstolpe</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65525">Klein</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94333">Adam</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115978">Melanoma</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84133">Baron</a></td>
+    <td><a href="https://singlecell.broadinstitute.org/single_cell/study/SCP345">Slyper</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87544">Chen</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124952">Bhattacherjee</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189120">Ghanem</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127465">Zilionis</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181919">HNSCC</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135133">Orozco</a></td>
+  </tr>
+</table>
 
 ## 🧰 Input format
 
