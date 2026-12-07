@@ -39,33 +39,23 @@ Clustering performance across datasets, evaluated over 10 consecutive runs using
 
 ## 🗃️ Data
 
-The datasets used in this study are listed below. Click a dataset name to access its source page.
+We evaluated scFANCL on seven scRNA-seq datasets. Click a dataset name below to open its source page.
 
 <table>
   <tr>
     <td><a href="https://www.10xgenomics.com/resources/datasets/3-k-pb-m-cs-from-a-healthy-donor-1-standard-1-1-0">10X PBMC</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE67835">Darmanis</a></td>
+    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65525">Klein</a></td>
     <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81252">Camp1</a></td>
   </tr>
   <tr>
-    <td><a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-5061">Segerstolpe</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65525">Klein</a></td>
     <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94333">Adam</a></td>
-  </tr>
-  <tr>
     <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115978">Melanoma</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84133">Baron</a></td>
-    <td><a href="https://singlecell.broadinstitute.org/single_cell/study/SCP345">Slyper</a></td>
-  </tr>
-  <tr>
     <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87544">Chen</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124952">Bhattacherjee</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189120">Ghanem</a></td>
   </tr>
   <tr>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127465">Zilionis</a></td>
     <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181919">HNSCC</a></td>
-    <td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135133">Orozco</a></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
